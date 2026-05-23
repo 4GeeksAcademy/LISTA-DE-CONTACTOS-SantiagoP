@@ -1,15 +1,33 @@
 {
-  "title": {
-    "en": "React.js Starter Template for web applications",
-    "es": "Plantilla Inicial para crear applicaciones semi-senior con React"
-  },
-  "description": {
-    "en": "This is a starter template for legit React.js projects. It includes a basic folder structure, a sample component, styles and other usual configurations to quicly kickstart your project.",
-    "es": "Este es una plantilla inicial para proyectos de React.js. Incluye una estructura básica de carpetas, un componente de ejemplo, estilos y otras configuraciones habituales para iniciar rápidamente tu proyecto."
-  },
-  "repository": "https://github.com/4geeksacademy/react-hello-webapp",
-  "preview": "",
-  "projectType": "template",
-  "difficulty": "beginner",
-  "technologies": ["React.js", "Javascript", "Vite"]
+{
+	"title" : "Contact List App Using React & Context",
+	"slug" : "contact-list-context",
+	"status": "published",
+	"difficulty": "intermediate",
+	"preview": "https://github.com/breatheco-de/exercise-contact-list-context/blob/master/preview.gif?raw=true",
+	"technologies": ["react.js","javascript","context.api","flux"],
+	"solution": "https://bitbucket.org/codingacademy/contact-list-context",
+	"duration" : 24,
+	"description" : "Create a simple contact list application using React.js",
+	"talents": [
+		{ "badge": "tag-master", "points": 10 },
+		{ "badge": "select-everything", "points": 5 },
+		{ "badge": "be-dry", "points": 5 },
+		{ "badge": "css-inspector", "points": 5 },
+		{ "badge": "source-inspector", "points": 10 },
+		{ "badge": "abc", "points": 5 },
+		{ "badge": "functional-developer", "points": 10 },
+		{ "badge": "js-inspector", "points": 10 },
+		{ "badge": "sass-master", "points": 5 },
+		{ "badge": "git-creator", "points": 5 },
+		{ "badge": "the-console", "points": 10 },
+		{ "badge": "mouse-god", "points": 5 },
+		{ "badge": "conditionals", "points": 5 },
+		{ "badge": "looper", "points": 5 },
+		{ "badge": "model-master", "points": 5 },
+		{ "badge": "control-freak", "points": 20 },
+		{ "badge": "model-master", "points": 20 }
+	],
+    "autoPlay": false,
+    "projectType": "project"
 }

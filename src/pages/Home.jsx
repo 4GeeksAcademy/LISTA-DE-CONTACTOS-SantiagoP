@@ -1,42 +1,55 @@
+import React, { useState, useEffect } from "react";
 import rigoImageUrl from "../assets/img/rigo-baby.jpg";
 import useGlobalReducer from "../hooks/useGlobalReducer.jsx";
-
-fetch (https://playground
-	method "GET" ,
-	headers: {
-		"Content-Type": "aplication/json"
-	}
-})
-   .then(resp => {
-	return resp.json()
-   })
-   .then(contactsData => {
-	console.log(contactsData)
-	setContacts(contactsData.contacts)
-   })
-}
-
-<ul className="list-group">
-	(tasks.map(tasks => (
-<TaskItem key={Task.id} text={task.label} id={task.id} onDelete={deleteTask} />
-
+import ContactCard from "../components/contactCard.jsx";
 
 export const Home = () => {
-const {contacts, setContacts} = useState({});
-const {newContact,setContacts} = 
 
-
-
+	const [contacts, setContacts] = useState([]);
+	const [newContact, setNewContact] = useState("");
+	
+	const fetchContacts = () => {
+		fetch('https://playground.4geeks.com/contact/agendas/MrMartinezTabata/', {
+			method: "GET",
+			headers: {
+						"Content-Type": "application/json"
+					}
+				})
+			.then (resp => {
+				return resp.json()
+			})
+			.then (contactsData =>{
+				console.log(contactsData)
+				setContacts (contactsData.contacts)
+			})		
+	}
+	
   const {store, dispatch} =useGlobalReducer()
-
+	
   useEffect(() => {
-	fetchContacts()
-  }, {})
+		fetchContacts()
+	}, [])
 
 	return (
-		 <div className="text-center mt-5">
-		{contacts.map((item)=>
-       return ({
-	
+		<div className="text-center mt-5">
+			<h1>Hello Rigo!!</h1>
+			<p>
+				<img src={rigoImageUrl} />
+			</p>
+		<div className="text-start mt-5">
+			{contacts.map((item)=> {
+				return (
+					<ContactCard
+						key={item.id}
+						id={item.id}
+						name={item.name}
+						phone={item.phone}
+						email={item.email}
+						address={item.address}
+					/>
+				);
+			})}
+		</div>
 	);
 }; 
+}
